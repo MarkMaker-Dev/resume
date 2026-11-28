@@ -1,0 +1,1302 @@
+# PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+# Resume Studio
+**Tagline:** One master resume. Every opportunity.
+
+| Document information | Details |
+|---|---|
+| Product name | Resume Studio |
+| Product type | Web Application (SaaS) |
+| Document version | 1.0 |
+| Status | Initial Product Specification |
+| Date | November 28, 2026 |
+| Platform | Web (Desktop-first, responsive) |
+| Primary audience | Job seekers and working professionals |
+
+---
+
+# 1. PRODUCT OVERVIEW
+
+## 1.1 Product Description
+
+Resume Studio is a web-based resume creation and management platform that allows users to create, edit, store, and tailor professional resumes for different job opportunities.
+
+The platform takes inspiration from Google Docs, offering a familiar document-editing experience while introducing AI capabilities specifically designed for resume writing and job application optimization.
+
+Its central concept is the **Master Resume**.
+
+Users create and maintain one comprehensive resume containing their professional experience, skills, education, achievements, projects, and other career information.
+
+When applying for a specific job, users can provide the job description. The AI analyzes the job requirements against the master resume and recommends modifications that would make the resume more relevant to that opportunity.
+
+Users review and approve the recommendations before generating a separate, tailored version.
+
+The original master resume remains unchanged.
+
+## 1.2 The Problem
+
+Job seekers often maintain multiple versions of their resumes manually.
+
+This creates several problems:
+
+- Users repeatedly rewrite the same professional information.
+- Maintaining multiple resume versions becomes difficult.
+- Important skills or experiences may be overlooked when applying for jobs.
+- Users struggle to identify which parts of their resume are relevant to a particular vacancy.
+- Most traditional resume builders focus on templates rather than the actual writing and management experience.
+- Users often lack guidance on how to adapt their resumes to specific job descriptions.
+
+## 1.3 The Solution
+
+Resume Studio solves these problems by providing three interconnected capabilities:
+
+**1. Create**
+
+A clean document editor where users can write, format, and manage their resumes.
+
+**2. Manage**
+
+A centralized workspace where users can store their master resume and all tailored resume versions.
+
+**3. Tailor with AI**
+
+An AI assistant that analyzes job descriptions, evaluates resume relevance, and recommends modifications.
+
+## 1.4 Product Vision
+
+To become the simplest and most intelligent way for professionals to create, maintain, and adapt their resumes for different career opportunities.
+
+## 1.5 Unique Value Proposition
+
+Unlike traditional resume builders, Resume Studio does not require users to start from scratch every time they apply for a new position.
+
+Users maintain one comprehensive professional document and generate job-specific versions from it.
+
+---
+
+# 2. PRODUCT GOALS AND OBJECTIVES
+
+## 2.1 Primary Goals
+
+1. Provide a familiar, intuitive document-editing experience.
+2. Allow users to create and maintain a comprehensive master resume.
+3. Allow users to manage multiple resume documents from one workspace.
+4. Use AI to analyze job descriptions and recommend relevant resume improvements.
+5. Allow users to generate separate, tailored resume versions without modifying their original master resume.
+6. Provide reliable PDF export functionality.
+
+## 2.2 Secondary Goals
+
+- Reduce the time required to prepare a job-specific resume.
+- Help users present their relevant qualifications more effectively.
+- Maintain document consistency across different resume versions.
+- Make resume editing simple enough for users without design or technical skills.
+
+## 2.3 Non-Goals
+
+The initial version will not attempt to become a complete career management platform.
+
+The following are outside the MVP scope:
+
+- Job discovery and job listings.
+- Job application tracking.
+- Cover letter generation.
+- Interview preparation.
+- Career coaching and mentorship.
+- Professional networking.
+- Recruiter and employer dashboards.
+- Real-time collaboration between multiple users.
+- A marketplace for resume templates.
+- Advanced analytics about job application success.
+
+The product should remain focused on resume creation, document management, and AI-assisted tailoring.
+
+---
+
+# 3. TARGET USERS AND USER PERSONAS
+
+## Persona 1: Active Job Seeker
+
+**Name:** Sarah  
+**Age:** 25–32  
+**Occupation:** Marketing Professional  
+**Experience:** 2–5 years
+
+### Background
+
+Sarah is actively searching for new employment opportunities. She frequently discovers vacancies that require slightly different skills and experience.
+
+She currently maintains several versions of her resume manually.
+
+### Pain Points
+
+- Rewriting her professional summary for different vacancies.
+- Remembering which experience to emphasize.
+- Managing multiple resume files.
+- Knowing whether her resume is relevant to a specific job.
+
+### Goals
+
+- Create one comprehensive resume.
+- Quickly tailor it for different positions.
+- Receive AI recommendations before applying.
+- Download a professional PDF.
+
+### How Resume Studio Helps
+
+Sarah creates a master resume and uses AI to adapt it for different job descriptions without repeatedly rebuilding her resume.
+
+---
+
+## Persona 2: Experienced Professional
+
+**Name:** Daniel  
+**Age:** 30–45  
+**Occupation:** Software Engineer  
+**Experience:** 6–12 years
+
+### Background
+
+Daniel has accumulated substantial professional experience across several companies and projects.
+
+His challenge is not a lack of experience but deciding which experiences are relevant to different opportunities.
+
+### Pain Points
+
+- A lengthy professional history.
+- Difficulty deciding what to remove or emphasize.
+- Maintaining multiple versions of his resume.
+- Repeating editing work for similar job opportunities.
+
+### Goals
+
+- Maintain a comprehensive professional record.
+- Generate focused resumes for different roles.
+- Preserve the full master resume.
+- Have control over AI recommendations.
+
+### How Resume Studio Helps
+
+Daniel maintains all his relevant career information in one master resume and generates customized versions for each position.
+
+---
+
+## Persona 3: Early-Career Applicant
+
+**Name:** Michael  
+**Age:** 20–25  
+**Occupation:** Recent Graduate / Junior Developer  
+**Experience:** 0–2 years
+
+### Background
+
+Michael is preparing his first professional resume. He has academic projects, personal projects, education, and limited work experience.
+
+### Pain Points
+
+- Not knowing how to structure a professional resume.
+- Difficulty writing professional descriptions.
+- Not knowing which skills are relevant to a vacancy.
+- Lack of confidence in his resume.
+
+### Goals
+
+- Create a resume easily.
+- Get writing recommendations.
+- Present projects and education professionally.
+- Tailor his resume to entry-level opportunities.
+
+### How Resume Studio Helps
+
+Michael starts with a simple resume document, receives AI writing assistance, and gets recommendations based on job descriptions.
+
+---
+
+# 4. PRODUCT SCOPE AND CORE FEATURES
+
+The platform will have three primary functional areas.
+
+## 4.1 Resume Creation and Editing
+
+The document editor is the core of the platform.
+
+### Functional Requirements
+
+- Users can create a new resume.
+- Users can create a resume from a starter document.
+- Users can edit document content directly.
+- Users can select and format text.
+- Users can add, remove, and modify headings.
+- Users can use numbered lists and bullet points.
+- Users can change font family and font size.
+- Users can apply bold, italic, and underline formatting.
+- Users can control text alignment and spacing.
+- Users can undo and redo changes.
+- Changes are automatically saved.
+- Users can rename documents.
+- Users can download resumes as PDF files.
+
+### Editor Design Principles
+
+The editor should resemble Google Docs rather than a traditional multi-step resume builder.
+
+The user should see a document canvas with a formatting toolbar.
+
+The document itself should remain the main focus.
+
+The editor should support a hybrid editing model:
+
+- Free document editing for familiar writing interactions.
+- Semantic resume sections so the system understands professional summaries, experience, education, projects, and skills.
+- AI operations that can target individual sections or selected text.
+
+## 4.2 Resume Management
+
+Users need one central place to manage all their resume documents.
+
+### Functional Requirements
+
+- Display all saved resumes.
+- Display the master resume separately or clearly identify it.
+- Display tailored resume versions.
+- Create new resumes.
+- Rename resumes.
+- Duplicate resumes.
+- Delete resumes with confirmation.
+- Search documents by name.
+- Sort documents by last modified date.
+- Mark important documents as starred.
+- Display the last modified date.
+- Display which master resume a tailored document originated from.
+
+### Document Types
+
+The platform will support two primary document types:
+
+**Master Resume**
+
+The comprehensive source document containing the user's professional information.
+
+**Tailored Resume**
+
+A separate version generated from the master resume for a particular job opportunity.
+
+A tailored resume must retain a relationship to its source master resume.
+
+Changes to a tailored resume must not automatically modify the master resume.
+
+## 4.3 AI Resume Tailoring
+
+This is the primary differentiating feature of Resume Studio.
+
+Users should be able to provide a job description and receive recommendations for improving the relevance of their resume.
+
+### Functional Requirements
+
+- Users can start a tailoring session from a master resume.
+- Users can enter the job title.
+- Users can enter the company name.
+- Users can paste the job description.
+- AI analyzes the job description.
+- AI identifies important skills, qualifications, and responsibilities.
+- AI compares those requirements with the user's resume.
+- AI identifies relevant experience and skills already present.
+- AI identifies relevant information that is missing or insufficiently emphasized.
+- AI recommends changes to the professional summary.
+- AI recommends improvements to work experience descriptions.
+- AI recommends relevant existing skills to emphasize.
+- AI can recommend reordering sections or experience entries.
+- Users can accept or reject individual recommendations.
+- Users can edit AI suggestions before applying them.
+- Users can apply multiple recommendations.
+- The system creates a new tailored resume.
+- The original master resume remains unchanged.
+
+AI must never invent professional experience, skills, certifications, qualifications, employers, or achievements.
+
+When information is missing, AI must ask the user for clarification rather than fabricate details.
+
+---
+
+# 5. INFORMATION ARCHITECTURE
+
+The application should have a simple navigation structure.
+
+## Main Navigation
+
+| Navigation | Purpose |
+|---|---|
+| Home | Workspace overview and recently edited documents |
+| My Resumes | All created and managed resume documents |
+| Starred | Important or frequently accessed documents |
+| Settings | Account preferences and application settings |
+
+The document editor should open as a dedicated workspace rather than another complex dashboard.
+
+AI tailoring should be accessible from the editor and the document workspace.
+
+## Main Application Screens
+
+1. Landing page.
+2. Sign-up and sign-in.
+3. Workspace dashboard.
+4. My Resumes page.
+5. Document editor.
+6. AI tailoring interface.
+7. Account settings.
+
+---
+
+# 6. USER JOURNEY
+
+This section describes how a typical user experiences the application from registration to generating a tailored resume.
+
+## Journey 1: Creating a Master Resume
+
+**Step 1: Discovery**
+
+The user visits Resume Studio and understands that the application helps create and tailor resumes.
+
+**Step 2: Registration**
+
+The user creates an account using email and password or an available social login option.
+
+**Step 3: Workspace**
+
+The user enters the dashboard and sees options to create a resume or manage existing documents.
+
+**Step 4: Create Resume**
+
+The user selects Create New Resume.
+
+**Step 5: Document Editing**
+
+A blank or starter resume document opens inside the document editor.
+
+The user enters personal information, professional summary, work experience, education, skills, and relevant projects.
+
+**Step 6: Automatic Saving**
+
+The system automatically saves document changes.
+
+**Step 7: Set as Master Resume**
+
+The user identifies the document as their master resume.
+
+**Step 8: Completion**
+
+The master resume is stored in the workspace and can be edited or used for future tailoring.
+
+## Journey 2: Tailoring a Resume for a Job
+
+**Step 1: Select Master Resume**
+
+The user opens their master resume.
+
+**Step 2: Start Tailoring**
+
+The user selects the Tailor for a Job action.
+
+**Step 3: Enter Job Information**
+
+The user provides the target job title, company name, and job description.
+
+**Step 4: AI Analysis**
+
+AI analyzes the job description and the master resume.
+
+**Step 5: Review Recommendations**
+
+The system displays recommendations with explanations.
+
+**Step 6: User Approval**
+
+The user accepts, rejects, or edits individual suggestions.
+
+**Step 7: Generate Tailored Resume**
+
+The system creates a new document using the approved changes.
+
+**Step 8: Final Editing**
+
+The user reviews and edits the tailored resume in the normal document editor.
+
+**Step 9: Export**
+
+The user downloads the tailored resume as a PDF.
+
+**Step 10: Document Management**
+
+The tailored resume is saved in the user's workspace and linked to the original master resume.
+
+## Journey 3: Managing Existing Resumes
+
+1. User opens My Resumes.
+2. System displays all available documents.
+3. User searches or selects a resume.
+4. User opens the document.
+5. User edits, renames, duplicates, stars, or deletes it.
+6. Changes are saved automatically.
+
+---
+
+# 7. USER FLOW
+
+## 7.1 Main User Flow
+
+```mermaid
+flowchart TD
+    A[Visit Resume Studio] --> B[Sign Up / Sign In]
+    B --> C[Workspace Dashboard]
+    C --> D{Choose an action}
+
+    D --> E[Create New Resume]
+    D --> F[Open Existing Resume]
+
+    E --> G[Document Editor]
+    F --> G
+
+    G --> H[Edit and Format Resume]
+    H --> I[Auto Save]
+
+    I --> J{Next Action}
+    J --> K[Export PDF]
+    J --> L[Save as Master Resume]
+    J --> M[Start AI Tailoring]
+
+    L --> N[Master Resume Stored]
+
+    M --> O[Enter Job Description]
+    O --> P[AI Analyzes Resume and Job]
+    P --> Q[Display Recommendations]
+    Q --> R[User Reviews Suggestions]
+    R --> S[Apply Approved Changes]
+    S --> T[Generate New Tailored Resume]
+    T --> U[Edit and Review]
+    U --> V[Export PDF]
+    V --> W[Save Tailored Version]
+```
+
+## 7.2 AI Tailoring Flow
+
+```mermaid
+flowchart TD
+    A[Select Master Resume] --> B[Click Tailor for a Job]
+    B --> C[Enter Job Details]
+    C --> D[Paste Job Description]
+    D --> E[Analyze Job Requirements]
+    E --> F[Analyze Master Resume]
+    F --> G[Compare Requirements and Evidence]
+    G --> H[Generate Recommendations]
+    H --> I{User Decision}
+    I -->|Accept| J[Apply Suggestion to Copy]
+    I -->|Reject| K[Keep Existing Content]
+    I -->|Edit| L[User Modifies Suggestion]
+    L --> J
+    J --> M[Review All Changes]
+    K --> M
+    M --> N[Create Tailored Resume]
+    N --> O[Save as Separate Document]
+```
+
+## 7.3 Important Business Rule
+
+The master resume is the original source of information.
+
+The tailoring process must create an independent copy.
+
+No AI recommendation should directly overwrite the master resume.
+
+---
+
+# 8. FUNCTIONAL REQUIREMENTS AND PRIORITIES
+
+The requirements are classified using MoSCoW prioritization.
+
+- Must Have: Required for the MVP.
+- Should Have: Important but not necessary for initial release.
+- Could Have: Useful improvements for future releases.
+- Won't Have: Explicitly excluded from the initial product scope.
+
+| Feature | Priority |
+|---|---|
+| User registration and authentication | Must Have |
+| Create resume | Must Have |
+| Document editor | Must Have |
+| Text formatting | Must Have |
+| Automatic saving | Must Have |
+| Master resume designation | Must Have |
+| Resume management | Must Have |
+| PDF export | Must Have |
+| Job description input | Must Have |
+| AI job description analysis | Must Have |
+| AI resume recommendations | Must Have |
+| Accept/reject AI recommendations | Must Have |
+| Generate separate tailored resume | Must Have |
+| Document version history | Should Have |
+| DOCX import | Should Have |
+| DOCX export | Should Have |
+| Restore previous versions | Should Have |
+| Multiple resume templates | Should Have |
+| Real-time collaboration | Could Have |
+| Shared resume links | Could Have |
+| Cover letter generation | Could Have |
+| Job application tracking | Won't Have |
+| Job listing platform | Won't Have |
+
+---
+
+# 9. DETAILED AI REQUIREMENTS
+
+The AI system should operate as an assistant that recommends modifications, not an automatic resume rewriting tool.
+
+## 9.1 Job Description Analysis
+
+The AI should extract:
+
+- Job title.
+- Required technical skills.
+- Preferred skills.
+- Required experience.
+- Education requirements.
+- Responsibilities.
+- Important keywords.
+- Relevant qualifications.
+
+## 9.2 Resume Analysis
+
+The AI should identify:
+
+- Existing skills relevant to the position.
+- Relevant professional experience.
+- Relevant projects.
+- Achievements that support the job requirements.
+- Areas where existing content could be more clearly presented.
+- Missing or unclear information.
+
+## 9.3 Recommendation Types
+
+| Recommendation | Description |
+|---|---|
+| Rewrite | Improve existing resume wording |
+| Emphasize | Highlight relevant existing experience |
+| Reorder | Change the order of relevant information |
+| Add | Suggest adding information already supplied or confirmed by the user |
+| Remove | Recommend removing irrelevant or redundant content |
+| Clarify | Request additional information from the user |
+
+## 9.4 Recommendation Interface
+
+Each recommendation should contain:
+
+1. The section being modified.
+2. The existing content.
+3. The suggested content.
+4. The reason for the suggestion.
+5. The job requirement it relates to.
+6. Accept, reject, and edit actions.
+
+## 9.5 AI Integrity Rules
+
+- Never invent qualifications or professional achievements.
+- Never change employment dates without user input.
+- Never add skills that the user has not confirmed.
+- Clearly distinguish between missing evidence and missing qualifications.
+- Explain why each recommendation is being made.
+- Preserve the original document.
+- Require user approval before applying suggestions.
+- Allow users to undo AI-generated changes.
+
+An estimated job relevance score may be displayed as supplementary information, but it must not be presented as a guaranteed ATS score or a prediction of hiring success.
+
+---
+
+# 10. DOCUMENT EDITOR REQUIREMENTS
+
+## 10.1 Editor Layout
+
+The editor should be inspired by Google Docs.
+
+### Top Navigation
+
+- Back to workspace.
+- Document title.
+- Saving status.
+- Undo.
+- Redo.
+- AI assistant.
+- Export PDF.
+
+### Formatting Toolbar
+
+- Font family.
+- Font size.
+- Bold.
+- Italic.
+- Underline.
+- Text color.
+- Text alignment.
+- Bullet points.
+- Numbered lists.
+- Line spacing.
+
+### Main Canvas
+
+- Centered document page.
+- Editable resume content.
+- Proper page margins.
+- Page break handling.
+- Multiple-page support.
+- Live formatting.
+
+### AI Assistant
+
+A contextual right-side panel that opens when the user requests AI assistance.
+
+It should not occupy the main editor by default.
+
+## 10.2 Editor Experience
+
+The following behaviors are expected:
+
+- Users can click and type directly in the document.
+- Users can select and modify existing text.
+- Users can paste content.
+- Users can format text.
+- Users can insert resume headings.
+- Users can add bullet points.
+- Users can undo and redo changes.
+- Changes are saved automatically.
+- The document should preserve formatting after saving and reopening.
+
+## 10.3 Document Formatting
+
+The application should support professional resume formatting, including:
+
+- A4 and US Letter paper sizes.
+- Consistent margins.
+- Readable typography.
+- Professional section headings.
+- Appropriate line spacing.
+- Page breaks.
+- Selectable text in exported PDFs.
+
+The default template should prioritize readability and ATS-friendly structure.
+
+---
+
+# 11. SYSTEM ARCHITECTURE AND RECOMMENDED TECHNOLOGY STACK
+
+The platform should use a modern, maintainable web architecture.
+
+## 11.1 Recommended Stack
+
+| Layer | Technology | Purpose |
+|---|---|---|
+| Frontend framework | Next.js | Main web application |
+| Programming language | TypeScript | Type safety |
+| UI styling | Tailwind CSS | Styling and layout |
+| UI components | shadcn/ui | Reusable interface components |
+| Document editor | Tiptap | Rich text editing |
+| Editor foundation | ProseMirror | Document structure and editing engine |
+| Backend | Next.js server-side routes | Business logic and API |
+| Database | PostgreSQL | User and document data |
+| Backend platform | Supabase | Database, authentication and storage |
+| Authentication | Supabase Auth | Account management |
+| AI integration | OpenAI API | Resume analysis and recommendations |
+| PDF generation | Playwright / Chromium | Consistent PDF export |
+| Validation | Zod | Input and AI response validation |
+| Hosting | Vercel | Web application deployment |
+| Error monitoring | Sentry | Application error monitoring |
+| Analytics | PostHog | Product usage analytics |
+| Version control | Git and GitHub | Source code management |
+
+## 11.2 Frontend
+
+**Next.js + TypeScript + Tailwind CSS**
+
+Next.js will handle the web application, routing, server-side operations, and application structure.
+
+TypeScript will help maintain consistency across the application.
+
+Tailwind CSS will support rapid development of a consistent design system.
+
+shadcn/ui can provide reusable controls such as dialogs, menus, buttons, dropdowns, and sidebars.
+
+## 11.3 Document Editor
+
+**Tiptap + ProseMirror**
+
+Tiptap is the recommended editor foundation because it allows the development of a custom document-editing experience.
+
+The application should use Tiptap's JSON document representation to store content.
+
+Custom document nodes or attributes should identify meaningful resume content such as:
+
+- Professional summary.
+- Work experience.
+- Education.
+- Skills.
+- Projects.
+- Certifications.
+
+This allows users to edit freely while preserving enough structure for intelligent AI operations.
+
+## 11.4 Backend and Database
+
+**Supabase + PostgreSQL**
+
+Supabase will provide:
+
+- User authentication.
+- PostgreSQL database.
+- File storage.
+- Database access policies.
+- Optional realtime capabilities.
+
+All resume records must be associated with authenticated users.
+
+Row Level Security must be enabled and tested on user-accessible database tables to prevent users from accessing other users' documents.
+
+## 11.5 AI Integration
+
+**OpenAI API**
+
+AI operations should run through secure server-side API endpoints.
+
+The frontend must never expose secret API keys.
+
+The AI should receive the relevant resume content and job description, perform its analysis, and return structured recommendations.
+
+Use schema-constrained outputs so the application can reliably interpret recommendations and present them as individual actions.
+
+Each AI recommendation should contain:
+
+- Recommendation ID.
+- Target document section.
+- Original text.
+- Suggested text.
+- Reason for modification.
+- Related job requirement.
+- Recommendation type.
+- User approval status.
+
+## 11.6 PDF Generation
+
+Use HTML/CSS rendering with Playwright/Chromium to generate consistent PDF documents.
+
+The exported document should preserve the layout, typography, margins, and pagination used by the resume template.
+
+---
+
+# 12. DATABASE DESIGN
+
+The database should support users, resume documents, versions, and AI tailoring sessions.
+
+## 12.1 Main Entities
+
+### Users
+
+Stores user account information.
+
+Fields:
+
+- id
+- email
+- full_name
+- created_at
+- updated_at
+
+### Resumes
+
+Stores all master and tailored documents.
+
+Fields:
+
+- id
+- user_id
+- title
+- resume_type (master, tailored, standard)
+- parent_resume_id
+- content_json
+- plain_text
+- document_settings
+- is_starred
+- created_at
+- updated_at
+
+`parent_resume_id` identifies the master resume from which a tailored resume was created.
+
+### Resume Versions
+
+Stores historical snapshots of documents.
+
+Fields:
+
+- id
+- resume_id
+- version_number
+- content_snapshot
+- change_description
+- created_at
+
+### Tailoring Sessions
+
+Stores job descriptions and AI analysis results.
+
+Fields:
+
+- id
+- user_id
+- source_resume_id
+- target_resume_id
+- job_title
+- company_name
+- job_description
+- analysis_result
+- status
+- created_at
+
+### AI Recommendations
+
+Stores individual recommendations generated during a tailoring session.
+
+Fields:
+
+- id
+- tailoring_session_id
+- target_section
+- original_content
+- suggested_content
+- recommendation_type
+- reason
+- related_requirement
+- status
+- created_at
+
+Recommendation statuses should include:
+
+- Pending.
+- Accepted.
+- Rejected.
+- Edited.
+
+## 12.2 Database Relationships
+
+- One user can own multiple resumes.
+- One master resume can produce multiple tailored resumes.
+- One tailoring session belongs to one source resume.
+- One tailoring session can contain multiple AI recommendations.
+- One resume can have multiple historical versions.
+- One tailored resume can reference its original master resume.
+
+## 12.3 Document Storage
+
+The application should store structured document content in JSON format rather than relying exclusively on HTML.
+
+This makes it easier to:
+
+- Restore documents.
+- Process content with AI.
+- Apply controlled modifications.
+- Generate different output formats.
+- Maintain document versions.
+
+---
+
+# 13. HIGH-LEVEL API REQUIREMENTS
+
+The backend should expose the following operations.
+
+| Endpoint / Operation | Method | Purpose |
+|---|---|---|
+| /api/resumes | GET | Retrieve user's resumes |
+| /api/resumes | POST | Create a resume |
+| /api/resumes/:id | GET | Retrieve a resume |
+| /api/resumes/:id | PATCH | Update resume content |
+| /api/resumes/:id | DELETE | Delete a resume |
+| /api/resumes/:id/duplicate | POST | Duplicate a resume |
+| /api/tailoring/analyze | POST | Analyze job and resume |
+| /api/tailoring/:id/recommendations | GET | Retrieve recommendations |
+| /api/tailoring/:id/apply | POST | Apply approved recommendations |
+| /api/resumes/:id/export | POST | Generate PDF |
+| /api/resumes/:id/versions | GET | Retrieve version history |
+
+All operations that access private documents must verify the authenticated user and document ownership.
+
+The exact API design can evolve during implementation.
+
+---
+
+# 14. NON-FUNCTIONAL REQUIREMENTS
+
+## 14.1 Performance
+
+- The workspace should load quickly on normal broadband connections.
+- Editor interactions should feel responsive.
+- Document saving should happen automatically without interrupting writing.
+- AI analysis should provide clear loading and error states.
+- PDF generation should not freeze the editor.
+- Large documents should remain editable without noticeable lag.
+
+## 14.2 Reliability
+
+- Document changes must not be lost during normal use.
+- Failed saves should be retried safely.
+- The editor should indicate when a document has unsaved changes.
+- Users must be able to recover from temporary network interruptions.
+- AI failures must not damage the original resume.
+
+## 14.3 Security
+
+- All application traffic must use HTTPS.
+- User authentication must be enforced.
+- Private documents must only be accessible to their owners.
+- Supabase Row Level Security must protect user data.
+- AI API keys must remain on the server.
+- File uploads must be validated.
+- Input must be validated on the server.
+- Rate limits should protect AI endpoints.
+- User resume data must be handled as personal information.
+
+## 14.4 Privacy
+
+Users should understand when resume content is sent to the external AI provider.
+
+The product should publish a clear privacy policy explaining what information is collected, processed, stored, and shared with service providers.
+
+Users should be able to permanently delete their accounts and associated documents, subject to applicable retention obligations.
+
+## 14.5 Accessibility
+
+- Keyboard navigation should be supported.
+- Controls should have accessible labels.
+- Text should have sufficient contrast.
+- Important actions should be understandable without relying on color alone.
+- The application should work with common screen readers wherever supported by the editor.
+
+## 14.6 Browser Support
+
+The initial application should support current versions of:
+
+- Google Chrome.
+- Microsoft Edge.
+- Mozilla Firefox.
+- Safari.
+
+---
+
+# 15. UI/UX DESIGN REQUIREMENTS
+
+## 15.1 Overall Design Direction
+
+The design should be inspired by Google Docs and modern productivity applications.
+
+The interface should be:
+
+- Minimal.
+- Professional.
+- Clean.
+- Document-focused.
+- Easy to navigate.
+- Distraction-free.
+
+## 15.2 Recommended Visual Identity
+
+| Element | Recommendation |
+|---|---|
+| Primary color | Deep Navy (#20334D) |
+| Secondary color | Soft Blue (#8CAED6) |
+| Main background | White / Light Gray |
+| Text | Dark Charcoal |
+| Borders | Subtle Gray |
+| Typography | Inter or a similar sans-serif |
+| Border radius | 8px–12px |
+| Layout | Sidebar + Main Workspace |
+
+Support light mode first. Dark mode can be added later.
+
+## 15.3 Design Principles
+
+1. The document should always be the primary focus.
+2. Do not overwhelm users with unnecessary features.
+3. AI should be available when needed but should not dominate the interface.
+4. Navigation should remain consistent.
+5. All document actions should be predictable.
+6. Use clear saving feedback.
+7. Make the interface feel like a professional writing environment.
+
+---
+
+# 16. MVP DEFINITION
+
+The first release should focus on proving that the core product works.
+
+## MVP Features
+
+### Authentication
+- Sign up.
+- Sign in.
+- Sign out.
+- Password reset.
+
+### Document Creation
+- Create new resume.
+- Open blank or starter document.
+- Edit document.
+- Format text.
+- Automatically save.
+
+### Resume Management
+- View all resumes.
+- Rename resumes.
+- Duplicate resumes.
+- Delete resumes.
+- Identify master resume.
+- Identify tailored resumes.
+
+### AI Tailoring
+- Enter target job information.
+- Paste job description.
+- Analyze job requirements.
+- Compare job requirements with resume content.
+- Generate recommendations.
+- Accept or reject recommendations.
+- Generate tailored resume.
+
+### Export
+- Export PDF.
+- Preserve document formatting.
+- Download the final document.
+
+## MVP Success Condition
+
+A new user should be able to:
+
+1. Register.
+2. Create a master resume.
+3. Save the document.
+4. Paste a job description.
+5. Receive AI recommendations.
+6. Approve selected changes.
+7. Generate a tailored resume.
+8. Download the tailored resume.
+
+This complete journey must work before additional features are introduced.
+
+---
+
+# 17. PRODUCT ROADMAP
+
+## Phase 1: Foundation
+
+**Objective:** Build the core application.
+
+Deliverables:
+- Project setup.
+- Authentication.
+- Workspace dashboard.
+- Resume creation.
+- Resume management.
+- Basic document editor.
+- Automatic saving.
+- Master resume identification.
+
+## Phase 2: Document Editing
+
+**Objective:** Deliver a reliable document-editing experience.
+
+Deliverables:
+- Rich-text formatting.
+- Resume document structure.
+- Page layout and pagination.
+- PDF generation.
+- Document duplication.
+- Basic version history.
+
+## Phase 3: AI Integration
+
+**Objective:** Build intelligent resume tailoring.
+
+Deliverables:
+- Job description input.
+- Job requirement extraction.
+- Resume analysis.
+- AI recommendations.
+- Recommendation approval interface.
+- Generation of separate tailored documents.
+
+## Phase 4: Testing and Launch
+
+**Objective:** Prepare the product for public use.
+
+Deliverables:
+- Security testing.
+- Database policy testing.
+- Cross-browser testing.
+- PDF export testing.
+- AI recommendation quality testing.
+- Error monitoring.
+- Production deployment.
+
+## Phase 5: Future Improvements
+
+Potential features:
+- DOCX import and export.
+- Additional resume templates.
+- Version restoration.
+- Better PDF customization.
+- Shared document links.
+- Optional collaborative editing.
+
+---
+
+# 18. SUCCESS METRICS AND KPIs
+
+The following metrics should be tracked to evaluate product performance.
+
+| Metric | What it measures |
+|---|---|
+| Registration conversion | Percentage of visitors who create accounts |
+| Resume creation rate | Percentage of users who create at least one resume |
+| Master resume completion | Percentage of users who establish a master resume |
+| AI tailoring adoption | Percentage of users who initiate tailoring |
+| Recommendation acceptance rate | Percentage of AI recommendations accepted |
+| Tailored resume generation | Number of successful tailored documents |
+| PDF export rate | Percentage of completed resumes exported |
+| Document retention | Number of users returning to edit documents |
+| Save reliability | Percentage of successful document-save operations |
+| AI error rate | Percentage of unsuccessful AI operations |
+
+## Initial Product Targets
+
+These are provisional targets to validate during beta testing, not established industry benchmarks.
+
+- At least 60% of activated users create a resume.
+- At least 40% of users who create a master resume try AI tailoring.
+- At least 90% of initiated tailoring sessions generate usable recommendations.
+- At least 95% of PDF exports complete successfully.
+- At least 99% of document-save operations succeed.
+
+The product team should review these targets using actual beta usage data.
+
+---
+
+# 19. RISKS AND MITIGATION
+
+| Risk | Mitigation |
+|---|---|
+| AI generates false information | Require evidence-based recommendations and user approval |
+| AI recommendations are irrelevant | Test with varied job descriptions and resume types |
+| Formatting breaks during export | Use a consistent document renderer and automated PDF tests |
+| Users lose document changes | Autosave, retries, snapshots, and recovery mechanisms |
+| Users access other people's resumes | Enforce database ownership policies and authorization tests |
+| Large documents slow down the editor | Optimize document rendering and autosave |
+| AI API costs become expensive | Add usage limits, monitor token consumption, and optimize prompts |
+| Master resume is accidentally overwritten | Separate source and tailored documents at the data and application levels |
+
+---
+
+# 20. ACCEPTANCE CRITERIA
+
+The initial product will be considered ready for launch when the following conditions are satisfied.
+
+### Account Management
+- Users can successfully register and log in.
+- Users can access only their own private workspace.
+- Users can sign out and recover their accounts.
+
+### Resume Creation
+- Users can create and edit resumes.
+- Users can format document content.
+- Documents are automatically saved.
+- Users can reopen previously saved documents without losing content.
+
+### Resume Management
+- Users can view, rename, duplicate, and delete documents.
+- Users can distinguish between master and tailored resumes.
+- Tailored resumes reference their source master resume.
+
+### AI Tailoring
+- Users can provide a job description.
+- AI can identify job requirements.
+- AI can compare job requirements with existing resume information.
+- Recommendations include explanations.
+- Users can accept, reject, and edit recommendations.
+- Approved modifications generate a separate resume.
+- The original master resume remains unchanged.
+
+### Export
+- Users can download a resume as PDF.
+- Exported content matches the approved document.
+- Formatting, margins, and pagination remain intact.
+- PDF text remains selectable.
+
+### Security
+- Users cannot access another user's documents.
+- API secrets remain server-side.
+- AI operations validate their inputs and outputs.
+
+---
+
+# 21. KEY PRODUCT DECISIONS
+
+The following decisions define the direction of the first release.
+
+| Area | Decision |
+|---|---|
+| Product identity | Google Docs-inspired resume workspace |
+| Primary use case | Create, manage, and tailor resumes |
+| Core document | Master Resume |
+| Editing experience | Hybrid free document editing with semantic resume structure |
+| AI behavior | Recommendation-based, not automatic rewriting |
+| Tailored documents | Independent copies of master resumes |
+| AI interface | Contextual right-side panel |
+| Main navigation | Home, My Resumes, Starred, Settings |
+| Primary export | PDF |
+| Platform | Desktop-first web application |
+| Initial design | Minimal, professional, light interface |
+| Development approach | MVP-first, feature-based architecture |
+
+---
+
+# 22. FINAL PRODUCT SUMMARY
+
+Resume Studio is a focused document application built specifically for creating, managing, and tailoring resumes.
+
+The product is centered around one simple idea:
+
+**A user should not have to rebuild their resume every time they apply for a job.**
+
+They should maintain one master resume containing their professional history, create separate versions for different opportunities, and use AI to identify which changes are worth making.
+
+The document editor provides the familiar Google Docs experience.
+
+The workspace provides straightforward document management.
+
+The AI assistant provides relevant recommendations while keeping the user in control.
+
+These three capabilities form the foundation of Resume Studio.
+
+**Product philosophy: One source of truth. Multiple opportunities. Complete user control.**
+
+---
+
+# 23. TECHNICAL REFERENCES
+
+- [Next.js App Router documentation](https://nextjs.org/docs/app) — application architecture and routing.
+- [Tiptap documentation](https://tiptap.dev/docs/editor/getting-started/overview) — structured rich-text editing and custom document schemas.
+- [Supabase documentation](https://supabase.com/docs) — PostgreSQL, authentication, storage, and data security.
+- [OpenAI Structured Outputs documentation](https://developers.openai.com/api/docs/guides/structured-outputs) — returning AI recommendations in a predictable schema.
+
+---
+
+# 24. RECOMMENDED NEXT STEPS
+
+Use this PRD as the foundation for three follow-on development documents, in this order:
+
+1. **UI/UX Design Specification:** Define every screen, component, interaction, and layout before development.
+2. **Technical Architecture Document:** Define the database schema, document editor architecture, AI integration, and API contracts.
+3. **Development Task Breakdown:** Break the MVP into manageable implementation tasks.
+
+The recommended next step is the UI/UX Design Specification, starting with the dashboard, document editor, and AI tailoring interface. This will provide a concrete design reference for implementation.
